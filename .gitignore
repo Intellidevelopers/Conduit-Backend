@@ -1,0 +1,14 @@
+.venv/
+.env*
+!.env.example
+__pycache__/
+*.sqlite3*
+*.log
+mail/
+.coverage
+.pytest_cache/
+*.pyc
+
+staticfiles/
+.ruff_cache/
+runtime/
